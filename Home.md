@@ -36,3 +36,7 @@ Danger Rate:
 > Herbivores: +5
 > Carnivores: -100
 Generation time: 20s
+Mutation odds: 40%
+Mutation factor: 3
+
+## Results
