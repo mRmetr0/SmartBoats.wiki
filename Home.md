@@ -8,7 +8,31 @@ This project focuses on Artificial Intelligence and how it behaves when given di
 ## Implementation
 During this assignment I will add another agent who competes with both already existing agents and see to what extent the new agent makes a difference.
 For the sake of convenience, I will refer to each agent as follows for the rest of this project:
-Plants -> Originally astablised boxes.
-Herbivores -> Boats.
-Omnivores -> New agent that will be able to get points from both herbivores and plants.
-Carnivores -> Pirates, now also able to get points form the new Herbivore agent.
+* Plants -> Boxes.
+* Herbivores -> Boats.
+* Carnivores -> Pirates.
+* Omnivores -> New agent.
+
+The function for the plants and herbivores will remain unchanged. However, The new agent, the omnivore, will be able to get points from both plants and herbivores. The Carnivores will now be able to also get points from the omnivore.
+
+Apart from the new agent and minor changes to how each agent can collect points, mechanics such as carrying over and mutating the genes in the new generation stays the same and is now also applicable to the omnivore.
+
+As a baseline, I will note the most relevant statistics that the base itteration starts with:
+Proportion:
+* Plants: 150.
+* Herbivores: 30.
+* Carnivores: 15.
+* Omnivores: 15.
+Danger Rate:
+* Herbivores: 
+> Plants: +2
+> Carnivores and omnivores: -100
+* Carnivores:
+> Plants: +0.1
+> Herbivores: +3
+> Omnivores: +5
+* Omnivores: 
+> Plants: +0.5
+> Herbivores: +5
+> Carnivores: -100
+* Generation time: 20s
