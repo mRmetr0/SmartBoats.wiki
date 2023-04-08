@@ -35,4 +35,4 @@ Danger Rate:
 > Plants: +0.5
 > Herbivores: +5
 > Carnivores: -100
-* Generation time: 20s
+Generation time: 20s
