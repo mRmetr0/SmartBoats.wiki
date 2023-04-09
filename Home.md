@@ -23,6 +23,7 @@ Proportion:
 * Herbivores: 30.
 * Carnivores: 15.
 * Omnivores: 15.
+
 Danger Rate:
 * Herbivores: 
 > Plants: +2
