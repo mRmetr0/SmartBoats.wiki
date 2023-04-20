@@ -20,9 +20,10 @@ The function for the plants and herbivores will remain unchanged. However, The n
 
 Apart from the new agent and minor changes to how each agent can collect points, mechanics such as carrying over and mutating the genes in the new generation stays the same and is now also applicable to the omnivore.
 
-Secondly, I will add a class that derives from the generation manager that includes the modulation of population density, the "populationManager". In this class I asjust a few methods sothat after each generation, the manager checks how many of each agent type is left, takes that into it's calculations. This will change the amount of that agent in the next generation. Agents that get no points will reduce the population amout while agents that perform exceptionally will increase their population amount. The population's size will not go below the parents amount. This way the system does not get permanently "damanged". but still all offsprings will get the genes (variables) from the best performing boat.
-
-
-
+Secondly, I will add a class that derives from the generation manager that includes the modulation of population density in between generations, the "PopulationManager". So if one population performs really well once, their population will grow in the next generation. On the opposite, if a population does not perform well, their next generation will shrink in size. 
+The manager can be modified to tweak the population growth of each agent. The most important modifiers are:
+* Minimal survival threshold: Each agent needs to have this amount of points to survive. If they do not meet this threshold, they lower the population amount.
+* Minimal offspring: Each newly generated population can not go below this number in size. This is to prevent any population from going "extinct" and permanently damaging the system.
+* Apex threshold: Agents that preform really well will have more points. The population will grow for each time that this agent's points exceeds this threshold.
 
 ## Results
