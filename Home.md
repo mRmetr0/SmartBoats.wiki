@@ -38,4 +38,14 @@ For the next test I decrease the apex population threshold for all populations a
 ![afbeelding](https://user-images.githubusercontent.com/99254814/233404223-a113f9fe-b102-4c4c-9d67-3c9f860910c2.png)
 ### Analysis
 It turns out that, in this iteration, it is harder for the herbivores to manage a large population at all. Where the carnivores thrive and the omnivores have an occasional spike in population growth. The spike in size of both the carnivores and herbivores are large at the start because the herbivores start with a large population but quickly reduce to their minimum population size, due to the success of the carnivore and omnivore. The carnivores can stay above their minimum size because the apex threshold is reduced, therefore it is easier for them to grow in population, alongside having a higher consistent growth modifier. And since they grow in size, they keep reducing the other populations to below their minimum size. Which is why they remain at the bottom throughout most of the simulation.
+### Custom consistent population growth
+I found in the previous tests that one consistent growth variable for all to be inaccurate and split the variable into 3, one for each population. I put the herbivores rather high, and the carnivores and omnivores and a lower value.
+![afbeelding](https://user-images.githubusercontent.com/99254814/233409429-58809e0d-4135-4d66-b0d3-dd5f64be4389.png)
+### Analysis
+This graph shows the correlation between each population more clearly then earlier tests. The herbivores grow due to the lack of predators at that time, the omnivores grow after the herbivores do because the herbivores give them the most amount of points, and their quantity increases. The carnivores grow because the omnivores give them the most amount of points and they increase in size. The herbivores decrease in size because their masses grow the omnivores population, which will then outnumber the herbivores. The omnivores shrink in size because the herbivores shrink, and because their masses make the carnivores grow in size. Lastly, the carnivores shrink after a while because their greater size decreases the omnivore population, thus decreasing their major source of points.
+### Larger herbivore growth
+Looking at the last test, I find the spikes and overall population size of the herbivores to be rather low and aim to have their sizes match a little more with that of the rest of the populations. So I increased the herbivore's consistent population growth and resulted this:
+![afbeelding](https://user-images.githubusercontent.com/99254814/233414996-b15bdbb5-4836-4eaf-8b60-03b55c3d672b.png)
+### Analysis
+
 
