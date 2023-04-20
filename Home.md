@@ -47,5 +47,7 @@ This graph shows the correlation between each population more clearly then earli
 Looking at the last test, I find the spikes and overall population size of the herbivores to be rather low and aim to have their sizes match a little more with that of the rest of the populations. So I increased the herbivore's consistent population growth and resulted this:
 ![afbeelding](https://user-images.githubusercontent.com/99254814/233414996-b15bdbb5-4836-4eaf-8b60-03b55c3d672b.png)
 ### Analysis
+The graph shows that the lower point of the herbivore's population has risen since the last test. The graph look more lively with all populations having higher and shorter spikes, apart from the herbivores, with longer, shorter spikes. The predator's spikes are larger because the overall growth of the herbivores are larger, so decreasing their population is a slower process, thus giving them more points over the spike's generations. But the spikes lower just as fast because at the top of the spikes, the predators are at their biggest in size and the herbivores in their smallest, thus making it difficult to acquire enough points to grow or survive at that point.
 
-
+## Conclusion
+A genetic algorithm such as this one can not accurately convey the entire process of an ecosystem as accurate as what occurs in real life. But it is capable to recreate something more simple with agents evolving to acquire the most amount of points with the circumstances that they are given. The simulation can give results that are similar to that of an actual ecosystem, regarding population density specifically and how one population's size can effect another population's size.
