@@ -28,7 +28,7 @@ The manager can be modified to tweak the population growth of each agent. The mo
 * Consistent population growth: No matter how the population performs, it's size will always grow with at least this variable.
 
 ## Results
-* Base Test
+# Base Test
 Starting with the base test run in which minimal changes were made to the manager's variables. The growth of each population is severely dependant on the performance of the agents themselves. The threshold to survive is high and the threshold to increase population is higher. Mutation odds are 25% and the mutation factor is large. I recorded 100 generations that each take 15 seconds.
 ![afbeelding](https://user-images.githubusercontent.com/99254814/233395813-1671b2aa-aa2e-41f0-8021-5bf45735bcc8.png)
 # Analysis
