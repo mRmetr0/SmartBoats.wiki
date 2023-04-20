@@ -27,3 +27,7 @@ The manager can be modified to tweak the population growth of each agent. The mo
 * Apex threshold: Agents that preform really well will have more points. The population will grow for each time that this agent's points exceeds this threshold.
 
 ## Results
+Starting with the base test run in which minimal changes were made to the manager's variables yields the following results:
+![afbeelding](https://user-images.githubusercontent.com/99254814/233395366-62c9e848-4647-4515-877b-0ea7d256b1e2.png)
+
+
