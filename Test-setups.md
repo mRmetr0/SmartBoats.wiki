@@ -30,21 +30,33 @@ Carnivore and Omnivore speed: 6
 All Distance factors are the same value as their weight values.
 
 ### Herbivore
+
 Plant: 1
+
 Herbivore: 0
+
 Carnivore: -1
+
 Omnivore: -1
 
 ### Carnivore
+
 Plant: 1
+
 Herbivore: 2
+
 Carnivore: 0
+
 Omnivore: 2
 
 ### Omnivore
+
 Plant: 1
+
 Herbivore: 2
+
 Carnivore: -1
+
 Omnivore: 0
 
 ## Base test
