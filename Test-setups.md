@@ -15,22 +15,22 @@ Herbivore speed: 7
 Carnivore and Omnivore sight: 40
 Carnivore and Omnivore speed: 6
 
-##Starting weights
+## Starting weights
 All Distance factors are the same value as their weight values.
 
-#Herbivore
+# Herbivore
 Plant: 1
 Herbivore: 0
 Carnivore: -1
 Omnivore: -1
 
-#Carnivore
+# Carnivore
 Plant: 1
 Herbivore: 2
 Carnivore: 0
 Omnivore: 2
 
-#Omnivore
+# Omnivore
 Plant: 1
 Herbivore: 2
 Carnivore: -1
