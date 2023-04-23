@@ -27,7 +27,7 @@ The manager can be modified to tweak the population growth of each agent. The mo
 * Apex threshold: Agents that preform really well will have more points. The population will grow for each time that this agent's points exceeds this threshold.
 * Consistent population growth: No matter how the population performs, it's size will always grow with at least this variable.
 
-## Results
+## Results first tests
 ## Base Test
 Starting with the base test run in which minimal changes were made to the manager's variables. The growth of each population is severely dependant on the performance of the agents themselves. The threshold to survive is high and the threshold to increase population is higher. Mutation odds are 25% and the mutation factor is large. I recorded 100 generations that each take 15 seconds. I will keep the amount of plants throughout this testing consistnetly at 175. 
 ![afbeelding](https://user-images.githubusercontent.com/99254814/233395813-1671b2aa-aa2e-41f0-8021-5bf45735bcc8.png)
@@ -40,6 +40,7 @@ For the next test I decrease the apex population threshold for all populations a
 ### Analysis
 It turns out that, in this iteration, it is harder for the herbivores to manage a large population at all. But the omnivores and carnivores do get spikes in population sizes. The spike in size of both the carnivores and herbivores are large at the start because the herbivores start with a large population but quickly reduce to their minimum population size, due to the success of the carnivore and omnivore. The carnivores can stay above their minimum size because the apex threshold is reduced, therefore it is easier for them to grow in population, alongside having a higher consistent growth modifier. And since they grow in size, they keep reducing the other populations to below their minimum size. Which is why they remain at the bottom throughout most of the simulation.
 
+## Results second tests
 ## Custom consistent population growth
 I found in the previous tests that one consistent growth variable for all to be inaccurate and split the variable into 3, one for each population. I put the herbivores rather high (5), and the carnivores and omnivores and a lower value (2).
 ![afbeelding](https://user-images.githubusercontent.com/99254814/233409429-58809e0d-4135-4d66-b0d3-dd5f64be4389.png)
