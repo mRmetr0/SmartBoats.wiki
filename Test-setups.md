@@ -17,10 +17,13 @@ Carnivore start count: 20
 Omnivore start count: 20
 
 ## Agent values
+
 Herbivore sight: 30
+
 Herbivore speed: 7
 
 Carnivore and Omnivore sight: 40
+
 Carnivore and Omnivore speed: 6
 
 ## Starting weights
