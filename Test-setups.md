@@ -8,7 +8,7 @@ Herbivore start count: 50
 Carnivore start count: 20
 Omnivore start count: 20
 
-##Agent values
+## Agent values
 Herbivore sight: 30
 Herbivore speed: 7
 
@@ -66,13 +66,13 @@ Apex herbivore threshold: 2
 Apex carnivore threshold: 3
 Apex omnivore threshold: 1
 
-## Custom consisten population growth
+## Custom consistent population growth
 Minimal herbivore threshold: 4
 Minimal carnivore threshold: 6
 Minimal omnivore threshold: 2
 
 Consistent growth herbivores: 5
-Consistent growth cernivores: 2
+Consistent growth carnivores: 2
 Consistent growth omnivores: 2
 
 Minimal herbivore offspring: 20
@@ -89,7 +89,7 @@ Minimal carnivore threshold: 6
 Minimal omnivore threshold: 2
 
 Consistent growth herbivores: 10
-Consistent growth cernivores: 2
+Consistent growth carnivores: 2
 Consistent growth omnivores: 2
 
 Minimal herbivore offspring: 20
