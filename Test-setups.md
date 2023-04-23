@@ -60,65 +60,97 @@ Carnivore: -1
 Omnivore: 0
 
 ## Base test
+
 Minimal herbivore threshold: 4
+
 Minimal carnivore threshold: 6
+
 Minimal omnivore threshold: 2
 
 Consistent growth: 1
 
 Minimal herbivore offspring: 15
+
 Minimal herbivore offspring: 10
+
 Minimal herbivore offspring: 10
 
 Apex herbivore threshold: 4
+
 Apex carnivore threshold: 6
+
 Apex omnivore threshold: 2
 
 ## low Apex threshold
+
 Minimal herbivore threshold: 4
+
 Minimal carnivore threshold: 6
+
 Minimal omnivore threshold: 2
 
 Consistent growth: 5
 
 Minimal herbivore offspring: 20
+
 Minimal herbivore offspring: 15
+
 Minimal herbivore offspring: 15
 
 Apex herbivore threshold: 2
+
 Apex carnivore threshold: 3
+
 Apex omnivore threshold: 1
 
 ## Custom consistent population growth
+
 Minimal herbivore threshold: 4
+
 Minimal carnivore threshold: 6
+
 Minimal omnivore threshold: 2
 
 Consistent growth herbivores: 5
+
 Consistent growth carnivores: 2
+
 Consistent growth omnivores: 2
 
 Minimal herbivore offspring: 20
+
 Minimal carnivores offspring: 10
+
 Minimal omnivores offspring: 10
 
 Apex herbivore threshold: 4
+
 Apex carnivore threshold: 6
+
 Apex omnivore threshold: 2
 
 ## Larger herbivore growth
+
 Minimal herbivore threshold: 4
+
 Minimal carnivore threshold: 6
+
 Minimal omnivore threshold: 2
 
 Consistent growth herbivores: 10
+
 Consistent growth carnivores: 2
+
 Consistent growth omnivores: 2
 
 Minimal herbivore offspring: 20
+
 Minimal carnivores offspring: 10
+
 Minimal omnivores offspring: 10
 
 Apex herbivore threshold: 4
+
 Apex carnivore threshold: 6
+
 Apex omnivore threshold: 2
