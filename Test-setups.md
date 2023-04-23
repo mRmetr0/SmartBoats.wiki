@@ -1,12 +1,19 @@
 # Setup used for assignment tests
 
 ## Overall setup
+
 Generation time: 15s
+
 Mutation factor: 2
+
 Mutation chance: 25
+
 Plants count: 175 (consistent over all generations and tests)
+
 Herbivore start count: 50
+
 Carnivore start count: 20
+
 Omnivore start count: 20
 
 ## Agent values
